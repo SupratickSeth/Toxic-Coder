@@ -1,43 +1,40 @@
 #include <stdio.h>
-int main()
-{
-    int day;
 
-    printf("Enter a number (1-7): ");
-    scanf("%d", &day);
+int main() {
 
-    switch (day)
-    {
-        case 1:
-        printf("Monday");
-        break;
+    int a, b;
+    char op;
 
-        case 2:
-        printf("Tuesday");
-        break;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
 
-        case 3:
-        printf("Wednesday");
-        break;
+    printf("Enter operator (+, -, *, /): ");
+    scanf(" %c", &op);
 
-        case 4:
-        printf("Thursday");
-        break;
+    switch(op) {
 
-        case 5:
-        printf("Friday");
-        break;
+        case '+':
+            printf("Result = %d", a + b);
+            break;
 
-        case 6:
-        printf("Saturday");
-        break;
+        case '-':
+            printf("Result = %d", a - b);
+            break;
 
-        case 7:
-        printf("Sunday");
-        break;
+        case '*':
+            printf("Result = %d", a * b);
+            break;
+
+        case '/':
+            if (b != 0)
+                printf("Result = %d", a / b);
+            else
+                printf("Cannot divide by zero");
+            break;
 
         default:
-        printf("invalid Numnber");
+            printf("Invalid Operator");
     }
+
     return 0;
 }
