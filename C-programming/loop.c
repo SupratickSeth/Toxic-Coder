@@ -1,11 +1,16 @@
 #include <stdio.h>
 int main()
 {
-    int i;
+    int i,j;
 
-    for(i = 1; i <= 10; i++)
+    for(i = 1; i <= 5; i++)
     {
-        printf("6*%d = %d\n", i,6*i);
+        for(j = 1; j <= i; j++)
+        {
+            printf("*");
+        }
+    
+        printf("\n");
     }
-    return 0;
+     return 0;   
 }
