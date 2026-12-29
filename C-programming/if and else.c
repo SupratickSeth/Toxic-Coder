@@ -1,28 +1,19 @@
 #include <stdio.h>
-
 int main()
 {
-    int marks;
+    int age;
 
-    printf("Enter your marks: ");
-    scanf("%d" , &marks);
+    printf("Enter your age: ");
+    scanf("%d", &age);
 
-    if(marks >= 40)
+    if (age > 18)
     {
-        printf("Pass");
+        printf("You are an Adult");
     }
-    if(marks >= 80)
+    else 
     {
-        printf("Grade A");
+        printf("You're Baccha");
     }
-    else
-    {
-        printf("Grade B");
-    }
-    else
-    {
-        printf("FAIL");
-    }
+    
     return 0;
 }
-
