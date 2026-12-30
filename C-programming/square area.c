@@ -1,14 +1,15 @@
 #include <stdio.h>
 int main ()
 {
-    int area , side;
+    float radius,area;
 
-    printf("Enter the side of square: ");
-    scanf("%d", &side);
+    printf("Enter the radius of circle: ");
+    scanf("%f", &radius);
 
-    area = side * side;
+    area = 3.14 * radius * radius;
 
-    printf("Area of square = %d", area);
+    printf("Area of the circle = %f", area);
 
     return 0;
+
 }
